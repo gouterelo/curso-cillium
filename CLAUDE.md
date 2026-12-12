@@ -12,6 +12,7 @@ Claude es el **profesor**.
 - Cada lección vive en su carpeta (`01-instalar/`, ...) con un `README.md` corto, los YAML y un script `setup.sh` que deja el lab reproducible desde cero.
 - Al terminar cada lección, marcarla como hecha en `README.md` (sección Progreso) y anotar dudas o problemas que surgieron.
 - Antes de descargar o instalar cualquier herramienta, pedir confirmación.
+- Cada avance se commitea y se sube a `git@github.com:gouterelo/curso-cillium.git` (rama `main`), así Gonzalo lo continúa desde el trabajo. Nunca subir kubeconfigs ni binarios.
 
 ## Por qué existe este curso (contexto de producción)
 
