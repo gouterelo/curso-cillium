@@ -1,0 +1,7 @@
+# Nada de credenciales ni binarios en el repo
+kubeconfig*
+*.kubeconfig
+.kube/
+bin/
+*.tar.gz
+*.tgz
